@@ -2,11 +2,9 @@ module github.com/caddy-dns/nameocean
 
 go 1.25
 
-replace github.com/libdns/nameocean => ../libdns-nameocean
-
 require (
 	github.com/caddyserver/caddy/v2 v2.10.2
-	github.com/libdns/nameocean v0.0.0
+	github.com/libdns/nameocean v0.1.0
 )
 
 require (
